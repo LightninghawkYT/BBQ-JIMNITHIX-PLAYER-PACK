@@ -1,0 +1,79 @@
+{
+  "version": "1.0.0",
+
+  "backdrop": {
+    "type": "solid",
+    "fadeTime": 2.0,
+    "color": "#BFB3DFD8"
+  },
+
+  "music": {
+    "asset": "",
+    "fadeTime": 0,
+    "looped": false
+  },
+
+  "outro": {
+    "type": "fade",
+    "fadeTime": 1.0
+  },
+
+  "dialogue": [
+    {
+      "speaker": "senpai-angry",
+      "speakerAnimation": "talk",
+      "box": "roses",
+      "boxAnimation": "angrySenpai",
+      "sounds": ["gameplay/dialogue/boxes/roses/angry-click"],
+
+      "text": ["You insufferable moron."]
+    },
+	{
+      "speaker": "senpai-angry",
+      "speakerAnimation": "talk",
+      "box": "roses",
+      "boxAnimation": "angrySenpai",
+      "sounds": ["gameplay/dialogue/boxes/roses/angry-click"],
+
+      "text": ["Keep going like this and you and your gay little friend will end up dead by sunrise."]
+    },
+    {
+      "speaker": "jimnithong-pixel",
+      "speakerAnimation": "talkEnter",
+      "box": "roses",
+      "boxAnimation": "idle",
+      "text": ["Dude... I didn't know this game was..."]
+    },
+	{
+      "speaker": "jimnithong-pixel",
+      "speakerAnimation": "talk",
+      "box": "roses",
+      "boxAnimation": "idle",
+
+      "text": ["P r o b l e m a t i c  M e d i a s ."]
+    },
+	{
+      "speaker": "senpai-bwuh",
+      "speakerAnimation": "talkEnter",
+      "box": "roses",
+      "boxAnimation": "idle",
+
+      "text": ["..."]
+    },
+	{
+      "speaker": "senpai-bwuh",
+      "speakerAnimation": "talk",
+      "box": "roses",
+      "boxAnimation": "idle",
+
+      "text": ["What the hell are you talking about?"]
+    },
+	{
+      "speaker": "jimnithong-pixel",
+      "speakerAnimation": "talkEnter",
+      "box": "roses",
+      "boxAnimation": "idle",
+      "text": ["Maybe old school retro games are worse than modern ones..."]
+    }
+  ]
+}
