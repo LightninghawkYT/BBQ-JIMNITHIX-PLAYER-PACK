@@ -41,7 +41,7 @@
       "box": "roses",
       "boxAnimation": "speaking",
 
-      "text": ["Certainly an... interesting duo."]
+      "text": ["Certainly an... ", "interesting duo."]
     },
     {
       "speaker": "jimnithong-pixel",
@@ -57,7 +57,7 @@
       "box": "roses",
       "boxAnimation": "speaking",
 
-      "text": ["Surely you jest."]
+      "text": ["Surely you jest... a pair as fruity as you two need nothing less than some simple guidance.."]
     },
 	{
       "speaker": "senpai",
@@ -65,7 +65,7 @@
       "box": "roses",
       "boxAnimation": "speaking",
 
-      "text": ["Perhaps a battle of song would help you two."]
+      "text": ["Perhaps a battle of song would help you two find your way along the right path!"]
     },
 	{
       "speaker": "jimnithong-pixel",
@@ -73,7 +73,7 @@
       "box": "roses",
       "boxAnimation": "speaking",
 
-      "text": ["NO ONE SPEAKS LIKE THIS."]
+      "text": ["WHAT? ","NO ONE SPEAKS LIKE THIS."]
     }
   ]
 }

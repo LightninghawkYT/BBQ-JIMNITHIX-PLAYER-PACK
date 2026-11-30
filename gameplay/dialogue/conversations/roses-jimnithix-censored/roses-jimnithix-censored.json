@@ -26,23 +26,61 @@
       "boxAnimation": "angrySenpai",
       "sounds": ["gameplay/dialogue/boxes/roses/angry-click"],
 
-      "text": ["This is placeholder dialogue sorry"]
+      "text": ["That was the most disgraceful use of one's voice I had ever heard."]
+    },
+	{
+      "speaker": "senpai-angry",
+      "speakerAnimation": "talk",
+      "box": "roses",
+      "boxAnimation": "angrySenpai",
+      "sounds": ["gameplay/dialogue/boxes/roses/angry-click"],
+
+      "text": ["Keep that garbage up and you and your gay little boyfriend will end up dead by sunrise."]
     },
     {
       "speaker": "jimnithong-pixel",
       "speakerAnimation": "talkEnter",
       "box": "roses",
       "boxAnimation": "idle",
-
-      "text": ["Aw man :("]
+      "text": ["DUDE... I HAD NO IDEA THIS GAME WAS..."]
     },
-    {
-      "speaker": "nene-pixel",
+	{
+      "speaker": "jimnithong-pixel",
       "speakerAnimation": "talk",
       "box": "roses",
       "boxAnimation": "idle",
 
-      "text": ["I'm here too!", "Hi!", "=D"]
+      "text": ["P r o b l e m a t i c  M e d i a s ."]
+    },
+	{
+      "speaker": "senpai-bwuh",
+      "speakerAnimation": "talkEnter",
+      "box": "roses",
+      "boxAnimation": "idle",
+
+      "text": ["..."]
+    },
+	{
+      "speaker": "senpai-bwuh",
+      "speakerAnimation": "talk",
+      "box": "roses",
+      "boxAnimation": "idle",
+
+      "text": ["What the hell are you talking about?"]
+    },
+	{
+      "speaker": "jimnithong-pixel",
+      "speakerAnimation": "talkEnter",
+      "box": "roses",
+      "boxAnimation": "idle",
+      "text": ["MAYBE... ",  "JUST MAYBE..."]
+    },
+  {
+    "speaker": "jimnithong-pixel",
+      "speakerAnimation": "talk",
+      "box": "roses",
+      "boxAnimation": "idle",
+      "text": ["THE OLD SCHOOL RETRO VIDEO GAMES ARE WORSE THAN THE ONES FROM MODERN DAY......"]
     }
   ]
 }
