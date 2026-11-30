@@ -26,7 +26,7 @@
       "boxAnimation": "angrySenpai",
       "sounds": ["gameplay/dialogue/boxes/roses/angry-click"],
 
-      "text": ["You insufferable moron."]
+      "text": ["That was the most disgraceful use of one's voice I had ever heard."]
     },
 	{
       "speaker": "senpai-angry",
@@ -35,14 +35,14 @@
       "boxAnimation": "angrySenpai",
       "sounds": ["gameplay/dialogue/boxes/roses/angry-click"],
 
-      "text": ["Keep going like this and you and your gay little friend will end up dead by sunrise."]
+      "text": ["Keep that garbage up and I'll pound your face in harder than you pound your gay little boyfriend every night."]
     },
     {
       "speaker": "jimnithong-pixel",
       "speakerAnimation": "talkEnter",
       "box": "roses",
       "boxAnimation": "idle",
-      "text": ["Dude... I didn't know this game was..."]
+      "text": ["DUDE... I HAD NO IDEA THIS GAME WAS..."]
     },
 	{
       "speaker": "jimnithong-pixel",
@@ -73,7 +73,14 @@
       "speakerAnimation": "talkEnter",
       "box": "roses",
       "boxAnimation": "idle",
-      "text": ["Maybe old school retro games are worse than modern ones..."]
+      "text": ["MAYBE... ",  "JUST MAYBE..."]
+    },
+  {
+    "speaker": "jimnithong-pixel",
+      "speakerAnimation": "talk",
+      "box": "roses",
+      "boxAnimation": "idle",
+      "text": ["THE OLD SCHOOL RETRO VIDEO GAMES ARE WORSE THAN THE ONES FROM MODERN DAY......"]
     }
   ]
 }
