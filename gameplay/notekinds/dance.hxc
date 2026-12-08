@@ -7,5 +7,6 @@ class DanceNoteKind extends NoteKind
     super('dance', 'Dance Notes (Jimnithong)');
 
     // NOTE: Implemented in jimnithong.hxc
+	// Fuckkkk I implemented this but theres noooo ANMIMATIONS FUCK
   }
 }
