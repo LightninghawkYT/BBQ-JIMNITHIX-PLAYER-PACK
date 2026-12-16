@@ -7,5 +7,6 @@ class MockNoteKind extends NoteKind
     super('mock', 'Mock Notes (Jimnithong)');
 
     // NOTE: Implemented in jimnithong.hxc
+	// FUUUUCCCKKK I DID IT AGAIN FUCKKKK I IMPLENETED IT WITH NO ANIMATION FUCKKACHBE
   }
 }
