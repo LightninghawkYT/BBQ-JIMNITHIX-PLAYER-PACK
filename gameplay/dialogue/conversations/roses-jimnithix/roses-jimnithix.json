@@ -50,7 +50,7 @@
       "box": "roses",
       "boxAnimation": "idle",
 
-      "text": ["P r o b l e m a t i c  M e d i a s ."]
+      "text": ["BAD."]
     },
 	{
       "speaker": "senpai-bwuh",
@@ -68,19 +68,20 @@
 
       "text": ["What the hell are you talking about?"]
     },
-	{
-      "speaker": "jimnithong-pixel",
-      "speakerAnimation": "talkEnter",
-      "box": "roses",
-      "boxAnimation": "idle",
-      "text": ["MAYBE... ",  "JUST MAYBE..."]
-    },
   {
     "speaker": "jimnithong-pixel",
       "speakerAnimation": "talk",
       "box": "roses",
       "boxAnimation": "idle",
-      "text": ["THE OLD SCHOOL RETRO VIDEO GAMES ARE WORSE THAN THE ONES FROM MODERN DAY......"]
+      "text": ["LIKE THIS IS JUST RETRO SLOP.. THIS IS NOTHINGBURGER.."]
+    },
+    {
+      "speaker": "senpai-bwuh",
+      "speakerAnimation": "talk",
+      "box": "roses",
+      "boxAnimation": "idle",
+
+      "text": ["???"]
     }
   ]
 }
