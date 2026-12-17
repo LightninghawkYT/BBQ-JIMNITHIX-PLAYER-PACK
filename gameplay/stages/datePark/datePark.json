@@ -103,6 +103,36 @@
    "zIndex": 20
   },
   {
+   "assetPath": "gameplay/stages/datePark/walkers/grab1",
+   "atlasSettings": null,
+   "name": "walker-grab1",
+   "position": [0, 10],
+   "scale": 0.8,
+   "scroll": [0.95, 0.95],
+   "startingAnimation": null,
+   "zIndex": 20
+  },
+  {
+   "assetPath": "gameplay/stages/datePark/walkers/grab2",
+   "atlasSettings": null,
+   "name": "walker-grab1",
+   "position": [0, 10],
+   "scale": 0.8,
+   "scroll": [0.95, 0.95],
+   "startingAnimation": null,
+   "zIndex": 20
+  },
+  {
+   "assetPath": "gameplay/stages/datePark/walkers/grab3",
+   "atlasSettings": null,
+   "name": "walker-grab1",
+   "position": [0, 10],
+   "scale": 0.8,
+   "scroll": [0.95, 0.95],
+   "startingAnimation": null,
+   "zIndex": 20
+  },
+  {
    "assetPath": "gameplay/stages/datePark/tree",
    "atlasSettings": null,
    "name": "tree",
