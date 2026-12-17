@@ -6,7 +6,7 @@ import funkin.util.WindowUtil;
 import funkin.ui.quickpanel.PanelActions;
 
 
-class jimnithongSoundCloud extends PanelEntry
+class JimnithongSoundCloud extends PanelEntry
 {
   public function new()
   {

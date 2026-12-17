@@ -6,7 +6,7 @@ import funkin.util.WindowUtil;
 import funkin.ui.quickpanel.PanelActions;
 
 
-class trombone extends PanelEntry
+class Trombone extends PanelEntry
 {
   public function new()
   {
