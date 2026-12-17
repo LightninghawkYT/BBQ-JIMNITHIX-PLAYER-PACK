@@ -1,0 +1,37 @@
+import funkin.play.song.Song;
+import funkin.play.PlayState;
+
+class TutorialJimnithixSong extends Song
+{
+	public function new()
+	{
+		super('tutorial', {variation: 'jimnithix'});
+	}
+  
+	public function onCreate()
+	{
+		PlayState.instance.camGame.fade(0xFF000000, 0, false, null, true);
+	}
+  
+	function onSongRetry()
+	{
+		PlayState.instance.camGame.fade(0xFF000000, 0.5, false, null, true);
+	}
+  
+	//This stopped working for some reason so it's commented out
+  
+	//public function onSongStart()
+	//{
+		//PlayState.instance.camGame.fade(0xFF000000, 4, true, null, true);
+	//}
+  
+	public function onStepHit(event:ScriptEvent)
+	{
+		super.onStepHit(event);
+
+		if (event.step == 0)
+		{
+			PlayState.instance.camGame.fade(0xFF000000, 4, true, null, true);
+		}
+	}
+}
